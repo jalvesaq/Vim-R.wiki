@@ -1,14 +1,10 @@
-
-
-
-
 Nvim-R is a file-type plugin. This means that its functionalities will be
 available only when an R file type is being edited (R, Rnoweb, Rhelp, Rmd,
 etc). However, if you need to run R with other file types, you can put in your
 `vimrc`:
 
 ```vim
-command RStart let oldft=&ft | set ft=r | exe 'set ft='.oldft | let b:IsInRCode = function("DefaultIsInRCode") | normal <LocalLeader>rf
+command RStart let oldft=&ft | set ft=r | exe 'set ft='.oldft | let b:IsInRCode = function("DefaultIsInRCode") | call StartR("R")
 ```
 
 The above Vim line will create the Normal mode command `:RStart` which when
