@@ -17,3 +17,10 @@ vim.g.cmdline_app = {
     r = 'ssh -t user@remote-machine R --no-save',
 }
 ```
+
+Most of Nvim-R's key bindings call functions that send code to R, and, because they
+will not be used, it is better to disable them:
+
+```lua
+vim.g.R_user_maps_only = 1
+```
