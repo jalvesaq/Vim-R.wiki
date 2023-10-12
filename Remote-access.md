@@ -24,3 +24,6 @@ will not be used, it is better to disable them:
 ```lua
 vim.g.R_user_maps_only = 1
 ```
+
+Finally, you may want to enable custom actions in _vimcmdline_ (seek `cmdline_actions`
+at [doc/vimcmdline.txt](https://github.com/jalvesaq/vimcmdline/blob/master/doc/vimcmdline.txt)).
