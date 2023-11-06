@@ -1,6 +1,6 @@
 ## Connection through `ssh`
 
-Please see https://github.com/jalvesaq/Nvim-R/blob/master/doc/remote_acess.md for examples of how to run R remotely through `ssh`.
+Please see https://github.com/jalvesaq/Nvim-R/blob/master/doc/remote_access.md for examples of how to run R remotely through `ssh`.
 
 ## Other ways of running R remotely?
 
