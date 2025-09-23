@@ -8,4 +8,4 @@ autocmd VimLeave * if exists("g:SendCmdToR") && string(g:SendCmdToR) != "functio
 
 If R is running in the built-in terminal, sending the command
 `quit(save = "no")` while leaving the editor will be meaningless because
-R will be killed by Vim/Neovim before having time to quit gracefully.
+R will be killed by Vim before having time to quit gracefully.
