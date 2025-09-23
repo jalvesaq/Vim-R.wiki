@@ -1,1 +1,1 @@
-To install Nvim-R on windows you first need to install Rtools. Make sure to first install [Rtools40](https://cran.r-project.org/bin/windows/Rtools/). This will allow Nvim-R to install nvimcom automatically. 
+To install Vim-R on Windows, you first need to install Rtools. Be sure to first install [Rtools40](https://cran.r-project.org/bin/windows/Rtools/). This will allow Nvim-R to install nvimcom automatically. 
