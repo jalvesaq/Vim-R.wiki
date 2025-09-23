@@ -1,4 +1,4 @@
-Nvim-R is a file-type plugin. This means that its functionalities will be
+Vim-R is a file-type plugin. This means that its functionalities will be
 available only when an R file type is being edited (R, Rnoweb, Rhelp, Rmd,
 etc). However, if you need to run R with other file types, you can put in your
 `vimrc`:
@@ -11,7 +11,7 @@ The above Vim line will create the Normal mode command `:RStart` which when
 run will:
 
   1. Set the file-type of the buffer being edited as "r" and, consequently,
-     enable Nvim-R.
+     enable Vim-R.
 
   2. Set the file-type back to its original value.
 
